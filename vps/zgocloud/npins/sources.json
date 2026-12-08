@@ -30,8 +30,8 @@
       "type": "Channel",
       "name": "nixos-unstable-small",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1137475.81ce944571ce/nixexprs.tar.xz",
-      "hash": "sha256-x4mgrk0Kbf2jFw6ZP5/NeRA2jvdlLAoWtgAUyUOAoBM="
+      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1138605.4daff3a7bf1d/nixexprs.tar.xz",
+      "hash": "sha256-TfEemb1uHdtReOtAuZ6dIX66IprRhhwohtzbamXnuGA="
     }
   },
   "version": 8
