@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f2c79f556e4ea361bdad05809d377e39094f69df",
-      "url": "https://github.com/shaogme/dot-base/archive/f2c79f556e4ea361bdad05809d377e39094f69df.tar.gz",
-      "hash": "sha256-LzWMJCW+AtdrD6VIiudhJYLNAXE8xMOjNZtE12ApTJE="
+      "revision": "77e1cfa0e2cddb888d4f788cb3636e1527953ff5",
+      "url": "https://github.com/shaogme/dot-base/archive/77e1cfa0e2cddb888d4f788cb3636e1527953ff5.tar.gz",
+      "hash": "sha256-dV6V12U3vV0dsYPcTmLwRILcn8xShaOvNXFzPks8Z6A="
     },
     "dot-exts": {
       "type": "Git",
@@ -22,16 +22,16 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "cc80187f06a6d1b688dfa5310a745c37579667f1",
-      "url": "https://github.com/shaogme/dot-exts/archive/cc80187f06a6d1b688dfa5310a745c37579667f1.tar.gz",
-      "hash": "sha256-4eFqvAeMD7DXjjjJ3c6WkrPN+139xoCwIZlrUOZzGmU="
+      "revision": "0040cbb0b05f727aa9371ef7f14c3b7ba959eba5",
+      "url": "https://github.com/shaogme/dot-exts/archive/0040cbb0b05f727aa9371ef7f14c3b7ba959eba5.tar.gz",
+      "hash": "sha256-1Izv93Gj6vD8pFy2EX4FvDzN7F1i5CS3csk+0i9QLQ4="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable-small",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1140371.fcfc24a6d866/nixexprs.tar.xz",
-      "hash": "sha256-Mc+UqDEC2ZFN/KuUiC1jGA0OOvjudImNf4CdXJv5AP0="
+      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1141303.bee1171e669d/nixexprs.tar.xz",
+      "hash": "sha256-g3TghndPD9LanSbbq2ENrpOcU9DVQrMp1N7+LsrmpBk="
     }
   },
   "version": 8
