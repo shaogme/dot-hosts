@@ -9,7 +9,7 @@
 本配置库深度集成并引入了两个底座组件，专为 VPS 和个人服务器提供极致调优和运维托管：
 
 * **[dot-base](https://github.com/shaogme/dot-base)**: 提供极简开箱即用的系统基础（SmartDNS、自动同步、自动更新、容器服务底座等）。
-* **[dot-exts](https://github.com/shaogme/dot-exts)**: 提供内核级优化（CachyOS）、自动化磁盘分区（Disko Btrfs）等进阶服务。
+* **[dot-exts](https://github.com/shaogme/dot-exts)**: 提供 CachyOS 与 XanMod 内核模块、自动化磁盘分区（Disko Btrfs）等进阶服务。
 
 每个主机目录（如 `vps/bagevm-jp`）都包含一份高度解耦、自完备的 `configuration.nix`、硬件数据 `facter.json` 以及由 `npins` 独立管理的外部依赖源。
 

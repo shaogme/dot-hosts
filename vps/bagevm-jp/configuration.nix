@@ -38,7 +38,7 @@ in
   imports = [
     # 1. 引入模块库
     dot-base.nixosModules.default
-    dot-base.nixosModules.kernel-xanmod
+    dot-exts.nixosModules.kernel.xanmod
     dot-exts.nixosModules.hardware.disk.btrfs
     ../common.nix
   ];
@@ -50,6 +50,7 @@ in
   
   # 基础功能启用
   base.enable = true;
+  exts.kernel.xanmod.enable = true;
   
   # Hardware 配置
   base.hardware.type = "vps";
